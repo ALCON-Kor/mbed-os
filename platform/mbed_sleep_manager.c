@@ -22,6 +22,7 @@
 #include "mbed_assert.h"
 #include "mbed_error.h"
 #include "mbed_stats.h"
+#include "mbed_wait_api.h"
 
 #include "hal/us_ticker_api.h"
 #include "hal/lp_ticker_api.h"
