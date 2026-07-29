@@ -92,8 +92,8 @@ typedef enum {
 } CANName;
 
 
-#define STDIO_UART_TX     USBTX
-#define STDIO_UART_RX     USBRX
+#define STDIO_UART_TX     P7_11
+#define STDIO_UART_RX     P7_10
 #define STDIO_UART        UART1
 
 

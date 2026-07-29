@@ -990,6 +990,7 @@ static void can_set_frequency(can_t *obj, int f) {
         clkc_val = CM0_RENESAS_RZ_A1_P1_CLK / 2;
     }
     /* calculate BRP bit and Choose max value of calculated frequency */
+    clkc_val = 63000000u / 2;
     for (tmp_tq = 8; tmp_tq <= 25; tmp_tq++) {
         /* f = fCAN / ((BRP+1) * Tq) */
         /* BRP = (fCAN / (f * Tq)) - 1 */

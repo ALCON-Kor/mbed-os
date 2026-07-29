@@ -21,7 +21,7 @@
 #define CAN_TEST_GLOBAL_CH  0
 
 /* gpio_api.c */
-#define GPIO_GROUP_MAX      7
+#define GPIO_GROUP_MAX      9
 
 /* pwmout_api.c */
 #undef FUNC_MOTOR_CTL_PWM
